@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Sample illustration of green paddy fields in Kamoke">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FBF4E2"/>
+      <stop offset="55%" stop-color="#E8F1EB"/>
+      <stop offset="100%" stop-color="#C8DFCF"/>
+    </linearGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F3DFAD"/>
+      <stop offset="100%" stop-color="#E5BA53"/>
+    </linearGradient>
+    <linearGradient id="field1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3A7D5E"/>
+      <stop offset="100%" stop-color="#2D6A4F"/>
+    </linearGradient>
+    <linearGradient id="field2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2D6A4F"/>
+      <stop offset="100%" stop-color="#1B4332"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#sky)"/>
+  <circle cx="640" cy="120" r="56" fill="url(#sun)" opacity="0.85"/>
+  <!-- Distant fields -->
+  <path d="M0 245 Q220 215 440 240 T800 230 L800 500 L0 500 Z" fill="#529471"/>
+  <!-- Midground paddy terrace -->
+  <path d="M0 290 Q240 265 480 295 T800 285 L800 500 L0 500 Z" fill="url(#field1)"/>
+  <!-- Foreground paddy field -->
+  <path d="M0 355 Q260 330 520 360 T800 345 L800 500 L0 500 Z" fill="url(#field2)"/>
+  <!-- Golden rice panicles -->
+  <g stroke="#E5BA53" stroke-width="3" stroke-linecap="round" fill="none" opacity="0.9">
+    <path d="M70 480 Q74 420 62 370"/>
+    <path d="M130 485 Q136 410 124 355"/>
+    <path d="M210 490 Q204 420 216 365"/>
+    <path d="M310 485 Q318 415 304 350"/>
+    <path d="M410 490 Q402 420 416 360"/>
+    <path d="M510 485 Q520 418 504 355"/>
+    <path d="M610 490 Q604 422 618 368"/>
+    <path d="M710 485 Q720 415 704 352"/>
+  </g>
+  <g fill="#F3DFAD">
+    <ellipse cx="60" cy="368" rx="5" ry="10" transform="rotate(-20 60 368)"/>
+    <ellipse cx="122" cy="352" rx="5" ry="10" transform="rotate(-15 122 352)"/>
+    <ellipse cx="218" cy="362" rx="5" ry="10" transform="rotate(15 218 362)"/>
+    <ellipse cx="302" cy="348" rx="5" ry="10" transform="rotate(-18 302 348)"/>
+    <ellipse cx="418" cy="358" rx="5" ry="10" transform="rotate(16 418 358)"/>
+    <ellipse cx="502" cy="352" rx="5" ry="10" transform="rotate(-18 502 352)"/>
+    <ellipse cx="620" cy="365" rx="5" ry="10" transform="rotate(14 620 365)"/>
+    <ellipse cx="702" cy="350" rx="5" ry="10" transform="rotate(-20 702 350)"/>
+  </g>
+</svg>

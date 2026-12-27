@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mill &amp; Delivery — Zeeshan Rice Mills (ZRM)</title>
+  <meta name="description" content="Sticky sideways scroll journey from paddy to cleaning, polishing, packing, and delivery all over Pakistan with our own trucks.">
+  <meta property="og:title" content="Mill &amp; Delivery — Zeeshan Rice Mills (ZRM)">
+  <meta property="og:description" content="Paddy to cleaning, polishing, packing, and nationwide delivery with our own trucks from Kamoke, Pakistan.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/og-preview.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Noto+Nastaliq+Urdu:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="mill-delivery">
+  <canvas id="grain-curtain-canvas" aria-hidden="true"></canvas>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-link" aria-label="Zeeshan Rice Mills Home">
+        <img src="assets/logo.svg" alt="Zeeshan Rice Mills (ZRM) logo" class="brand-logo" width="142" height="36">
+      </a>
+      <nav id="site-nav" class="site-nav" data-site-nav aria-label="Main navigation">
+        <a href="index.html" class="nav-link" data-i18n="nav.home">Home</a>
+        <a href="about.html" class="nav-link" data-i18n="nav.about">About</a>
+        <a href="products.html" class="nav-link" data-i18n="nav.products">Products</a>
+        <a href="mill-delivery.html" class="nav-link is-active" data-i18n="nav.mill">Mill &amp; Delivery</a>
+        <a href="contact.html" class="nav-link" data-i18n="nav.contact">Contact &amp; Quote</a>
+        <a href="contact.html" class="btn btn-gold btn-sm nav-cta" data-i18n="nav.cta">Get a Quote</a>
+      </nav>
+      <div class="header-actions">
+        <button type="button" class="lang-toggle" aria-label="Switch language between English and Urdu"><span class="active-lang">EN</span> | <span>اردو</span></button>
+        <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation menu">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="cinematic-hero" style="min-height:76svh;">
+      <div class="hero-wallpaper-wrap" data-parallax="0.22">
+        <img src="assets/wallpaper-mill.jpg" alt="Sample image of rice mill machinery" class="hero-wallpaper" width="1400" height="900">
+      </div>
+      <div class="hero-scrim" aria-hidden="true"></div>
+      <div class="container hero-content">
+        <span class="eyebrow" data-i18n="mill.eyebrow">Kamoke Processing Unit</span>
+        <h1 data-word-reveal data-i18n="mill.h1">From Paddy to Our Trucks</h1>
+        <p class="hero-lead" data-i18n="mill.lead">
+          Scroll down to glide sideways through all five stages of Zeeshan Rice Processing Unit—from raw paddy to our trucks delivering across Pakistan.
+        </p>
+      </div>
+      <span class="sample-badge wallpaper-sample-badge" data-i18n="common.sampleImage">Sample image</span>
+    </section>
+
+    <section id="mill-scroll-pin" class="mill-scroll-pin">
+      <div class="mill-sticky-viewport">
+        <div class="container">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:1rem;margin-bottom:0.5rem;">
+            <span class="eyebrow" style="margin-bottom:0;" data-i18n="mill.journeyEyebrow">Sideways Mill Journey</span>
+            <span style="font-size:0.84rem;color:var(--gold-200);" data-i18n="mill.scrollHint">Scroll to travel →</span>
+          </div>
+          <div class="mill-progress-bar">
+            <div id="mill-progress-fill" class="mill-progress-fill"></div>
+          </div>
+        </div>
+
+        <div id="mill-track" class="mill-track">
+          <article class="mill-stage-card tilt-card">
+            <div class="stage-anim-box" aria-hidden="true">
+              <svg viewBox="0 0 220 110" width="220" height="110">
+                <path d="M55 95 Q60 45 48 15" stroke="#E5BA53" stroke-width="3" fill="none"/>
+                <path d="M110 95 Q116 40 105 12" stroke="#95D5B2" stroke-width="3" fill="none"/>
+                <path d="M165 95 Q160 45 172 18" stroke="#E5BA53" stroke-width="3" fill="none"/>
+                <circle class="anim-sieve" cx="110" cy="40" r="6" fill="#F3DFAD"/>
+              </svg>
+            </div>
+            <div class="sample-media ratio-16-10">
+              <img src="assets/paddy-field.svg" alt="Sample image of paddy" loading="lazy" width="600" height="375">
+              <span class="sample-badge" data-i18n="common.sampleImage">Sample image</span>
+            </div>
+            <h3 data-i18n="mill.s1Title">01 • Paddy Arrival</h3>
+            <p style="opacity:0.86;" data-i18n="mill.s1Desc">Raw paddy arrives at Zeeshan Rice Processing Unit, Tattlae Aali Road, near Saim Nala, Kamoke.</p>
+          </article>
+
+          <article class="mill-stage-card tilt-card">
+            <div class="stage-anim-box" aria-hidden="true">
+              <svg viewBox="0 0 220 110" width="220" height="110">
+                <g class="anim-sieve">
+                  <rect x="45" y="34" width="130" height="14" rx="4" fill="#95D5B2"/>
+                  <rect x="55" y="60" width="110" height="12" rx="4" fill="#E5BA53"/>
+                </g>
+              </svg>
+            </div>
+            <div class="sample-media ratio-16-10">
+              <img src="assets/rice-mill.jpg" alt="Sample image of rice cleaning" loading="lazy" width="600" height="375">
+              <span class="sample-badge" data-i18n="common.sampleImage">Sample image</span>
+            </div>
+            <h3 data-i18n="mill.s2Title">02 • Cleaning Sieves</h3>
+            <p style="opacity:0.86;" data-i18n="mill.s2Desc">Vibrating sieves separate dust, straw, and impurities from the paddy before milling.</p>
+          </article>
+
+          <article class="mill-stage-card tilt-card">
+            <div class="stage-anim-box" aria-hidden="true">
+              <svg viewBox="0 0 220 110" width="220" height="110">
+                <g class="anim-roller" style="transform-origin:78px 55px;">
+                  <circle cx="78" cy="55" r="24" fill="none" stroke="#E5BA53" stroke-width="5" stroke-dasharray="10 6"/>
+                </g>
+                <g class="anim-roller-rev" style="transform-origin:142px 55px;">
+                  <circle cx="142" cy="55" r="24" fill="none" stroke="#FAF8F3" stroke-width="5" stroke-dasharray="10 6"/>
+                </g>
+              </svg>
+            </div>
+            <div class="sample-media ratio-16-10">
+              <img src="assets/white-broken-rice.jpg" alt="Sample image of polished broken rice" loading="lazy" width="600" height="375">
+              <span class="sample-badge" data-i18n="common.sampleImage">Sample image</span>
+            </div>
+            <h3 data-i18n="mill.s3Title">03 • Polishing Rollers</h3>
+            <p style="opacity:0.86;" data-i18n="mill.s3Desc">Milled and polished into white and coloured broken rice grades (B1, B2, B3) and milling by-products.</p>
+          </article>
+
+          <article class="mill-stage-card tilt-card">
+            <div class="stage-anim-box" aria-hidden="true">
+              <div style="width:68px;height:86px;border:3px solid #E5BA53;border-radius:10px 10px 16px 16px;position:relative;overflow:hidden;background:rgba(255,255,255,0.06);">
+                <div class="anim-sack-fill" style="position:absolute;bottom:0;left:0;right:0;background:linear-gradient(180deg,#FAF8F3,#E5BA53);"></div>
+              </div>
+            </div>
+            <div class="sample-media ratio-16-10">
+              <img src="assets/rice-byproducts.jpg" alt="Sample image of packed rice sacks" loading="lazy" width="600" height="375">
+              <span class="sample-badge" data-i18n="common.sampleImage">Sample image</span>
+            </div>
+            <h3 data-i18n="mill.s4Title">04 • Sacks Filling</h3>
+            <p style="opacity:0.86;" data-i18n="mill.s4Desc">Packed for large and small orders—no minimum order, anyone can buy.</p>
+          </article>
+
+          <article class="mill-stage-card tilt-card">
+            <div class="stage-anim-box" aria-hidden="true" style="flex-direction:column;gap:0.4rem;">
+              <div style="font-size:0.72rem;letter-spacing:0.08em;color:var(--gold-200);text-transform:uppercase;">Kamoke • Lahore • Multan • Karachi</div>
+              <div class="anim-truck-drive" style="font-size:2rem;">🚚💨</div>
+              <div style="width:85%;height:3px;background:repeating-linear-gradient(90deg,#E5BA53 0 12px,transparent 12px 22px);"></div>
+            </div>
+            <div class="sample-media ratio-16-10">
+              <img src="assets/delivery-truck.jpg" alt="Sample image of ZRM delivery truck" loading="lazy" width="600" height="375">
+              <span class="sample-badge" data-i18n="common.sampleImage">Sample image</span>
+            </div>
+            <h3 data-i18n="mill.s5Title">05 • Trucks Across Pakistan</h3>
+            <p style="opacity:0.86;" data-i18n="mill.s5Desc">Delivered all over Pakistan with our own trucks; delivery charges confirmed on WhatsApp.</p>
+            <a href="contact.html" class="btn btn-gold btn-sm" data-i18n="mill.s5Btn">Build a Quote</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-heading" data-i18n="brandName">Zeeshan Rice Mills (ZRM)</div>
+          <ul class="footer-list">
+            <li data-i18n="contact.addressVal">Zeeshan Rice Processing Unit, Tattlae Aali Road, near Saim Nala, Kamoke, Pakistan</li>
+            <li><span data-i18n="contact.phoneLabel">Phone / WhatsApp:</span> <a href="tel:03004066490" class="ltr-num">03004066490</a></li>
+            <li data-i18n="common.noMinimum">No minimum order • Anyone can buy</li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-heading" data-i18n="footer.pages">Pages</div>
+          <ul class="footer-list">
+            <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+            <li><a href="about.html" data-i18n="nav.about">About ZRM</a></li>
+            <li><a href="products.html" data-i18n="nav.products">Products &amp; Prices</a></li>
+            <li><a href="mill-delivery.html" data-i18n="nav.mill">Mill &amp; Delivery</a></li>
+            <li><a href="contact.html" data-i18n="nav.contact">Contact &amp; Quote</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-heading" data-i18n="footer.follow">Follow Us</div>
+          <ul class="footer-list">
+            <li><a href="https://www.tiktok.com/@zeeshanricemills" target="_blank" rel="noopener noreferrer">TikTok (@zeeshanricemills)</a></li>
+            <li><a href="https://www.facebook.com/people/Zeeshan-rice-mills/61594163588294/" target="_blank" rel="noopener noreferrer">Facebook (Zeeshan rice mills)</a></li>
+            <li><a href="https://www.instagram.com/zeeshan_rice_mills_/" target="_blank" rel="noopener noreferrer">Instagram (@zeeshan_rice_mills_)</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span data-i18n="footer.bottomLeft">Zeeshan Rice Mills (ZRM) — Kamoke, Pakistan</span>
+        <span data-i18n="footer.bottomRight">Prices updated 27 Dec 2026 • Sample website with placeholder images</span>
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/923004066490" target="_blank" rel="noopener noreferrer" class="sticky-whatsapp" aria-label="Chat on WhatsApp 03004066490">
+    <span>💬 <span data-i18n="common.whatsappSticky">WhatsApp ZRM</span></span>
+  </a>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="data.js"></script>
+  <script src="i18n.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
